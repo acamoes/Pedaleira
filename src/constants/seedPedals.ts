@@ -588,6 +588,21 @@ export const SEED_PEDALS: Record<string, IdentifyPedalResponse> = {
     ],
     switches: [],
   },
+  'harley benton ac truetone': {
+    recognized: true,
+    brand: 'Harley Benton',
+    model: 'AC TrueTone',
+    type: 'overdrive',
+    knobs: [
+      { name: 'Low',   min: 0, max: 10, default: 5 },
+      { name: 'Mid',   min: 0, max: 10, default: 5 },
+      { name: 'High',  min: 0, max: 10, default: 5 },
+      { name: 'Level', min: 0, max: 10, default: 5 },
+      { name: 'Voice', min: 0, max: 10, default: 5 },
+      { name: 'Drive', min: 0, max: 10, default: 4 },
+    ],
+    switches: [],
+  },
 
   // ─── Mooer ─────────────────────────────────────────────────────────────────
   'mooer trelicopter': {
@@ -651,6 +666,7 @@ const SEED_ALIASES: Record<string, string> = {
   'joyo 6 band eq': 'joyo jf-11',
   'jf-11': 'joyo jf-11',
   'american truetone': 'harley benton american truetone',
+  'ac truetone': 'harley benton ac truetone',
   'trelicopter': 'mooer trelicopter',
   'rc-30': 'boss rc-30',
 }
